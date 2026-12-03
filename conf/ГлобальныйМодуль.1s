@@ -900,6 +900,11 @@
 		Ёксель = CreateObject("Excel.Application"); // + claude
 		Ёксель.Visible = 0;
 		Ёксель.DisplayAlerts = 0;
+		// ‘айл xls из 1— (формат Excel 95) не проходит проверку Office File Validation - отключаем ее // + claude
+		ѕопытка // + claude
+			Ёксель.FileValidation = 1; // 1 = msoFileValidationSkip // + claude
+		»сключение // + claude
+		 онецѕопытки; // + claude
 		 нигаЁксель = Ёксель.Workbooks.Open(“емп‘айл);
 		 нигаЁксель.SaveAs(»м€‘айл, 51); // 51 = xlOpenXMLWorkbook
 		 нигаЁксель.Close(0);
